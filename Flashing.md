@@ -12,4 +12,4 @@
 6)Press the flash/upgrade button and select your image
 
 # Flashing a non-network connected/bricked dreambox using dreamup
-Download dreamup from this link and follow the guide on the page: https://www.dream-multimedia-tv.de/e...ashing-dreamup
+Download dreamup from this link and follow the guide on the page: https://dreambox.de/en/dm500-hd-flashing-dreamup
